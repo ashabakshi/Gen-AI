@@ -205,6 +205,45 @@ Examples:
 **Simple idea:**
 
 > Model = The AI that generates the response.
+## Models
+
+Models form the **intelligence layer** of a Generative AI application. They generate text, embeddings, or other outputs and connect our application to LLM providers such as OpenAI, Google, and Anthropic.
+
+In practical Generative AI, there are **3 important types of models**:
+
+### 1. Chat / Language Models 💬
+
+Generate text and can:
+
+* Answer questions
+* Write code
+* Summarize content
+* Power chatbots and AI assistants
+
+### 2. Embedding Models 🔢
+
+Convert text into **numerical vectors**.
+
+Used for:
+
+* convert text into numbers (vectors)
+* Ranking
+* Finding similar content
+* RAG applications
+
+### 3. Multimodal Models 👁️🎵
+
+Work with more than just text. They can process inputs such as:
+
+* Text
+* Images
+* Audio
+* Files
+* Sometimes video
+
+> **Chat/Language → Generate text**
+> **Embedding → Convert text into vectors**
+> **Multimodal → Work with multiple types of data**
 
 ---
 
@@ -223,6 +262,74 @@ LangChain also provides **Prompt Templates**, which allow us to create reusable 
 **Simple idea:**
 
 > Prompt = Instructions given to the AI.
+
+
+Without a prompt, the model has no clear direction. LLMs are powerful, but they are **not mind readers**.
+
+The quality of the output often depends on **how clearly we instruct the model**.
+
+> **Better prompt → Better output**
+
+### Types of Prompts
+
+### 1. Simple Prompt
+
+A direct and straightforward instruction.
+
+**Example:**
+
+```text
+Explain what Machine Learning is.
+```
+
+---
+
+### 2. System + User Prompt
+
+Modern chat models can use different types of instructions:
+
+* **System Prompt** → Sets the model's behavior, tone, and rules.
+* **User Prompt** → Contains the user's actual question or request.
+
+**Example:**
+
+```text
+System: You are a helpful AI teacher.
+
+User: Explain LLMs in simple terms.
+```
+
+---
+
+### 3. Prompt Templates
+
+Instead of writing the same prompt manually every time, we can create a **reusable template** with variables.
+
+**Example:**
+
+```text
+Explain {topic} in simple terms.
+```
+
+Here, `{topic}` can be replaced dynamically.
+
+**Useful for:** Building AI applications where the input changes.
+
+---
+
+### 4. Structured Output
+
+Used when we want the model to return information in a **specific format**, such as JSON, bullet points, or fixed fields.
+
+**Example:**
+
+```text
+Return the answer in JSON format with:
+- definition
+- example
+```
+
+This makes the output **structured and easier for applications to process**.
 
 ---
 
@@ -245,6 +352,19 @@ Final Answer
 ```
 
 Instead of manually handling every step, LangChain can help organize these steps into a workflow.
+
+A chain is a sequence of steps connected together.
+instead of :
+we create:
+step1->step2->step3->Final output
+
+Real AI application are not one-step.
+example:
+Summarize this article and translate it into hindi.
+what actully happens?
+1. Summarize text
+2. Translate summary 
+3. Return result
 
 **Simple idea:**
 
@@ -294,7 +414,16 @@ Retrieve Relevant Information
 LLM
     ↓
 Answer
-```
+``` 
+LLMs:
+
+Dont know your company data 
+dont know private doucments
+dont update in real time
+
+so how do we solve this?
+we connect external knowledge.
+That system is called Retrieval 
 
 **Simple idea:**
 
@@ -352,3 +481,4 @@ LangChain provides these components so we can connect an **LLM with prompts, dat
 
 > **LLM = The intelligence 🧠**
 > **LangChain = Tools and framework for building an application around it 🛠️**
+ 
