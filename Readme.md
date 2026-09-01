@@ -481,4 +481,13 @@ LangChain provides these components so we can connect an **LLM with prompts, dat
 
 > **LLM = The intelligence 🧠**
 > **LangChain = Tools and framework for building an application around it 🛠️**
- 
+
+
+ ## Practical Implementation of LLM
+
+- Created a project folder and set up a separate virtual environment for the project.
+- Installed the required Generative AI libraries and dependencies inside the environment.
+- Stored API keys securely in a `.env` file instead of directly writing them in the Python code.
+- Created a `chat.py` file to implement and run the LLM application.
+- Before running the Python file, the virtual environment must be activated so that the project uses its installed dependencies.
+- Using a virtual environment avoids installing the required packages repeatedly and keeps the project dependencies isolated and organized.
